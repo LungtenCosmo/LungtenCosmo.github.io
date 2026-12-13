@@ -14,6 +14,8 @@ The **Nature Conservation Division (NCD)** of the **Department of Forests and Pa
 
 This is the **first nationwide effort in Bhutan to study the demography and distribution of takin and musk deer**, and to project how their habitat may change under a warming climate. I am grateful to have led the report as a national coordinator alongside Chhimi Dorji, Karma Wangdi, Kuenley Tenzin and Sonam Dema, with co-authors from protected areas, Divisional Forest Offices, UWIFoRT and WWF Bhutan.
 
+**[Download the full report (PDF) ↗](/assets/publications/2026-status-takin-musk-deer-bhutan.pdf)**
+
 ## The Survey
 
 From **November 2025 to August 2026**, **eight protected areas and eleven Divisional Forest Offices** set **511 cameras at 480 stations** across the known range of both species, from about 1,200 m to 4,700 m. The 465 stations that ran for at least 30 days gave **60,072 camera-days**. The report brings together three independent analyses of the survey: population density and abundance, occurrence and daily activity, and current and future habitat suitability.

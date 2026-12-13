@@ -5,6 +5,8 @@ date: 2026-10-18
 category: "Field Notes"
 subtitle: "A field reflection on tiger conservation, livestock losses and the responsibility to support mountain herders"
 image: /assets/news/tracking-mountain-tigers/tiger-pugmark.jpg
+description: "Field reflection on tracking mountain tigers in Bhutan, livestock losses, and supporting herders to sustain human-tiger coexistence."
+keywords: "tiger Bhutan, mountain tigers, human-tiger conflict, livestock depredation, tiger conservation Bhutan, Lungten Dorji"
 ---
 
 ![Large carnivore pawprint recorded during field tracking in Bhutan](/assets/news/tracking-mountain-tigers/tiger-pugmark.jpg)

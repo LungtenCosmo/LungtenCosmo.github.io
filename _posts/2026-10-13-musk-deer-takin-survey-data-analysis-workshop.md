@@ -5,6 +5,8 @@ date: 2026-10-13
 category: "Field Notes"
 subtitle: "A landmark effort to turn national wildlife survey records into broader biodiversity evidence"
 image: /assets/news/mongar-2026/workshop-mongar.jpg
+description: "Mongar workshop where DoFPS field staff analysed national musk deer and takin camera-trap survey data, including other mammals recorded across Bhutan."
+keywords: "musk deer and takin survey, national takin survey, camera trap data analysis, Mongar workshop, DoFPS Bhutan, Bhutan wildlife survey, Lungten Dorji"
 ---
 
 <a href="https://lungtencosmo.github.io/assets/news/mongar-2026/workshop-mongar.jpg" target="_blank" rel="noopener"><img src="https://lungtencosmo.github.io/assets/news/mongar-2026/workshop-mongar.jpg" alt="Participants at the Mongar survey data analysis and report generation workshop" loading="lazy" style="display:block;max-width:100%;height:auto;margin:1.25rem auto;"></a>

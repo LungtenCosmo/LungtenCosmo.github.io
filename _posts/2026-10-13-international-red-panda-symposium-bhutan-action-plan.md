@@ -5,6 +5,8 @@ date: 2026-10-13
 category: "Field Notes"
 subtitle: "Presenting Bhutan's Red Panda Conservation Action Plan 2025–2035 and exploring opportunities for Himalayan conservation collaboration"
 image: /assets/news/red-panda-symposium-2026/red-panda-symposium-group-photo.jpg
+description: "Presenting Bhutan's Red Panda Conservation Action Plan 2025-2035 at the International Red Panda Symposium 2026 in Kathmandu, Nepal."
+keywords: "red panda Bhutan, Red Panda Conservation Action Plan, International Red Panda Symposium 2026, Himalayan conservation, Lungten Dorji"
 ---
 
 ![Participants at the International Red Panda Symposium 2026 in Kathmandu](/assets/news/red-panda-symposium-2026/red-panda-symposium-group-photo.jpg)

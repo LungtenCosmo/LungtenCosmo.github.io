@@ -5,6 +5,8 @@ date: 2026-12-13
 category: "Publication"
 subtitle: "Bhutan's first nationwide estimates of the demography and distribution of its national animal and the endangered Himalayan musk deer"
 image: /assets/news/takin-musk-deer-report-2026/report-launch-group.jpg
+description: "Bhutan's national takin and musk deer survey report: camera-trap estimates of ~7,000 musk deer and ~690 takin, distribution and climate outlook."
+keywords: "national takin survey, takin survey Bhutan, musk deer survey Bhutan, Status of Takin and Musk Deer in Bhutan, Bhutan takin population, Himalayan musk deer, camera trap survey Bhutan, Nature Conservation Division, Lungten Dorji"
 ---
 
 <a href="https://lungtencosmo.github.io/assets/news/takin-musk-deer-report-2026/report-launch-group.jpg" target="_blank" rel="noopener"><img src="https://lungtencosmo.github.io/assets/news/takin-musk-deer-report-2026/report-launch-group.jpg" alt="Dignitaries holding copies of the Status of Takin and Musk Deer in Bhutan report at its launch in Thimphu" loading="lazy" style="display:block;max-width:100%;height:auto;margin:1.25rem auto;"></a>

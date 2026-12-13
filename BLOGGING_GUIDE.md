@@ -19,6 +19,9 @@ layout: post
 title: "Your post title"
 category: "Project news"
 subtitle: "Optional one-sentence subtitle"
+description: "Optional Google snippet, under 160 characters, using the words people search for"
+keywords: "Optional, comma-separated, search phrases"
+image: /assets/news/your-topic/photo.jpg
 ---
 
 Write your post here.
@@ -30,6 +33,12 @@ You can use **bold text**, *italics*, headings and lists.
 - First point
 - Second point
 ```
+
+## Getting posts found on Google
+
+- `description` is the text Google shows under your link. If you leave it out, the subtitle is used. Name the species, place and topic in plain words (for example "national takin survey in Bhutan").
+- `image` is used as the preview picture when the post is shared on social media.
+- New posts are added to `sitemap.xml` automatically. After publishing an important post, open Google Search Console, paste the post URL into **URL inspection** and click **Request indexing**.
 
 ## Suggested categories
 

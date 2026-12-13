@@ -4,9 +4,11 @@ title: "Listening to Nubi: Coexistence at the Heart of Tiger Conservation"
 date: 2026-09-11
 category: "Field Notes"
 subtitle: "Community voices, livestock losses and an innovative approach to sustaining human–tiger coexistence in one of Bhutan's important tiger landscapes."
+description: "Community voices from Nubi Gewog on livestock losses and an innovative approach to human-tiger coexistence in Wangchuck Centennial National Park, Bhutan."
+keywords: "Nubi tiger, human-tiger coexistence, Wangchuck Centennial National Park, livestock losses, tiger conservation Bhutan, Lungten Dorji"
 ---
 
-[← All news & field notes](/news.html)
+[← All news & field notes](/news/)
 
 ![Mangdiphu village in Nubi Gewog](/assets/news/nubi-tiger-coexistence/mangdiphu-village.jpg)
 *Mangdiphu village, on the extreme northern side of Nubi Gewog, within Wangchuck Centennial National Park.*

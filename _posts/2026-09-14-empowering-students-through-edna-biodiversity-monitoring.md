@@ -4,6 +4,8 @@ title: "Empowering Students Through eDNA Biodiversity Monitoring in Bhutan"
 date: 2026-09-14
 category: "Field Notes"
 subtitle: "Bringing modern biodiversity monitoring into the classroom and the field at Tshaphel Middle Secondary School, Haa"
+description: "Students at Tshaphel Middle Secondary School, Haa, learn environmental DNA (eDNA) biodiversity monitoring with NCD, BTFEC, WWF and ETH Zurich."
+keywords: "eDNA Bhutan, environmental DNA, biodiversity monitoring, Haa, students, ETH Zurich, WWF Bhutan, Lungten Dorji"
 ---
 
 Students at **Tshaphel Middle Secondary School in Haa** are gaining hands-on experience with **environmental DNA (eDNA)**, a modern biodiversity monitoring tool that helps detect species from genetic traces left in water, soil, and other environments. The initiative brings conservation science into the classroom and the field, helping young learners connect Bhutan’s rich biodiversity with practical skills for protecting it.

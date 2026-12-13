@@ -5,6 +5,8 @@ date: 2026-10-25
 category: "Field Notes"
 subtitle: "What GPS and VHF tracking revealed about the home ranges of common leopards, Asiatic golden cats, leopard cats and dholes"
 image: /assets/news/bhutan-carnivore-tracking/common-leopard-collaring-team.jpg
+description: "GPS and VHF tracking of common leopards, Asiatic golden cats, leopard cats and dholes in Bhutan: home ranges and the challenge of following wildlife."
+keywords: "carnivore tracking Bhutan, GPS collar, home range, common leopard, Asiatic golden cat, leopard cat, dhole, movement ecology, Lungten Dorji"
 ---
 
 *Reflections from my PhD fieldwork and movement-ecology research in Bhutan.*

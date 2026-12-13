@@ -10,6 +10,7 @@ layout: null
   </url>
   <url>
     <loc>{{ '/news/' | absolute_url }}</loc>
+    <lastmod>{{ site.posts.first.date | date: '%Y-%m-%d' }}</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -21,4 +22,8 @@ layout: null
     <priority>0.7</priority>
   </url>
   {% endfor %}
+  {% for file in site.static_files %}{% if file.extname == '.pdf' and file.path contains '/assets/publications/' %}
+  <url>
+    <loc>{{ file.path | absolute_url | xml_escape }}</loc>
+  </url>{% endif %}{% endfor %}
 </urlset>

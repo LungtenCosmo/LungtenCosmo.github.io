@@ -9,7 +9,7 @@ description: "Bhutan's national takin and musk deer survey report: camera-trap e
 keywords: "national takin survey, takin survey Bhutan, musk deer survey Bhutan, Status of Takin and Musk Deer in Bhutan, Bhutan takin population, Himalayan musk deer, camera trap survey Bhutan, Nature Conservation Division, Lungten Dorji"
 ---
 
-<a href="https://lungtencosmo.github.io/assets/news/takin-musk-deer-report-2026/report-launch-group.jpg" target="_blank" rel="noopener"><img src="https://lungtencosmo.github.io/assets/news/takin-musk-deer-report-2026/report-launch-group.jpg" alt="Dignitaries holding copies of the Status of Takin and Musk Deer in Bhutan report at its launch in Thimphu" loading="lazy" style="display:block;max-width:100%;height:auto;margin:1.25rem auto;"></a>
+<a href="https://lungtendorji.com/assets/news/takin-musk-deer-report-2026/report-launch-group.jpg" target="_blank" rel="noopener"><img src="https://lungtendorji.com/assets/news/takin-musk-deer-report-2026/report-launch-group.jpg" alt="Dignitaries holding copies of the Status of Takin and Musk Deer in Bhutan report at its launch in Thimphu" loading="lazy" style="display:block;max-width:100%;height:auto;margin:1.25rem auto;"></a>
 *Launch of the Status of Takin and Musk Deer in Bhutan report at the opening session of the 2nd Asian Ranger Congress 2026 in Thimphu.*
 
 The **Nature Conservation Division (NCD)** of the **Department of Forests and Park Services** has published the national report *Status of Takin and Musk Deer in Bhutan: From Demography and Distribution* (NCD 2026; ISBN 978-99980-26-10-0). It follows the [Mongar data analysis and report generation workshop]({% post_url 2026-10-13-musk-deer-takin-survey-data-analysis-workshop %}), where field staff and analysts worked together on the survey data, and the [BBS news coverage of the survey](https://www.bbs.bt/246532/).
@@ -20,7 +20,7 @@ This is the **first nationwide effort in Bhutan to study the demography and dist
 
 The report was launched coinciding with the **opening session of the 2nd Asian Ranger Congress 2026 in Thimphu** by the **Hon'ble Minister of the Ministry of Energy and Natural Resources, Royal Government of Bhutan**. It was a fitting occasion, since the survey itself was carried out by rangers and field staff across Bhutan.
 
-<a href="https://lungtencosmo.github.io/assets/news/takin-musk-deer-report-2026/report-launch-stage.jpg" target="_blank" rel="noopener"><img src="https://lungtencosmo.github.io/assets/news/takin-musk-deer-report-2026/report-launch-stage.jpg" alt="Book launch of the Status of Takin and Musk Deer in Bhutan report on stage at the 2nd Asian Ranger Congress 2026 in Thimphu" loading="lazy" style="display:block;max-width:100%;height:auto;margin:1.25rem auto;"></a>
+<a href="https://lungtendorji.com/assets/news/takin-musk-deer-report-2026/report-launch-stage.jpg" target="_blank" rel="noopener"><img src="https://lungtendorji.com/assets/news/takin-musk-deer-report-2026/report-launch-stage.jpg" alt="Book launch of the Status of Takin and Musk Deer in Bhutan report on stage at the 2nd Asian Ranger Congress 2026 in Thimphu" loading="lazy" style="display:block;max-width:100%;height:auto;margin:1.25rem auto;"></a>
 *The book launch on stage at the 2nd Asian Ranger Congress 2026, Thimphu.*
 
 **[Download the full report (PDF) ↗](/assets/publications/2026-status-takin-musk-deer-bhutan.pdf)**

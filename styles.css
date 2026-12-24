@@ -248,18 +248,13 @@ footer { display: flex; justify-content: space-between; gap: 20px; padding: 24px
 .project-details[open] summary::after { content: '–'; }
 .project-details p { margin: 12px 0 0; font-size: 14px; line-height: 1.65; }
 .project-partners { color: #435248 !important; }
-.news-teaser {
-  position: relative;
-  min-height: 520px;
-  display: flex;
-  align-items: center;
-  background:
-    linear-gradient(90deg, rgba(12,35,27,.86) 0%, rgba(12,35,27,.70) 45%, rgba(12,35,27,.40) 75%, rgba(12,35,27,.30) 100%),
-    url('/assets/news/news-teaser-rangers.jpg') center center / cover no-repeat #1d3a2e;
-}
-.news-teaser-inner { width: 100%; display:grid; grid-template-columns: 1fr auto; gap: 48px; align-items:end; }
+/* Full-width collage shown uncropped, with the text on a panel below it */
+.section.news-teaser { padding: 0; background: #1d3a2e; }
+.news-teaser-photo { display: block; }
+.news-teaser-photo img { display: block; width: 100%; height: auto; }
+.news-teaser-inner { padding: 56px clamp(22px, 7vw, 110px) 64px; display:grid; grid-template-columns: 1fr auto; gap: 48px; align-items:end; }
 .news-teaser .section-label { color: #e9f1e8; }
-.news-teaser h2 { margin: 10px 0 14px; max-width: 900px; color: #fff; text-shadow: 0 2px 18px rgba(0,0,0,.35); }
+.news-teaser h2 { margin: 10px 0 14px; max-width: 900px; color: #fff; }
 .news-teaser p { max-width: 700px; color: rgba(255,255,255,.88); font-size: 17px; }
 .news-teaser .button.primary { background: #fff; color: var(--forest); }
 
@@ -310,7 +305,7 @@ footer { display: flex; justify-content: space-between; gap: 20px; padding: 24px
 .post-content { font-size:18px; line-height:1.8; color:#3f4c44; padding-top:30px; }
 .post-content h2, .post-content h3 { font-family:'Playfair Display',serif; color:var(--ink); margin-top:1.8em; }
 .post-content img { max-width:100%; border-radius:18px; }
-@media (max-width:960px){ .news-teaser-inner{grid-template-columns:1fr}.blog-grid{grid-template-columns:1fr} .news-teaser{min-height:0;background:linear-gradient(180deg, rgba(12,35,27,.78) 0%, rgba(12,35,27,.82) 100%), url('/assets/news/news-teaser-rangers.jpg') 30% center / cover no-repeat #1d3a2e} }
+@media (max-width:960px){ .news-teaser-inner{grid-template-columns:1fr}.blog-grid{grid-template-columns:1fr} .news-teaser-inner{gap:28px;padding-top:40px;padding-bottom:48px} .news-teaser .button.primary{justify-self:start} }
 
 
 /* v5 project photography: show the complete image without cropping */

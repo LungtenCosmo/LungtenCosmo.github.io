@@ -158,7 +158,7 @@ img.brand-mark { display: block; flex-shrink: 0; object-fit: cover; object-posit
 
 .output-list { margin-top: 40px; border-top: 1px solid var(--line); }
 .output-row { display: grid; grid-template-columns: 140px 1fr auto; gap: 24px; align-items: center; padding: 24px 0; border-bottom: 1px solid var(--line); transition: padding .2s ease; }
-.output-row:hover { padding-left: 10px; }
+a.output-row:hover { padding-left: 10px; }
 .output-type { color: var(--muted); font-size: 11px; text-transform: uppercase; letter-spacing: .1em; }
 .output-row strong { font-family: 'Playfair Display', serif; font-size: 21px; font-weight: 600; }
 
